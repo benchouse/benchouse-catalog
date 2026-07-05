@@ -11,5 +11,14 @@
   "pricing": "included with Snowflake",
   "vendorLockIn": "proprietary",
   "vendorLockInNote": "semantics built-in",
+  "databasesSupported": [
+    "snowflake"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://www.snowflake.com/en/product/features/cortex/"
 }

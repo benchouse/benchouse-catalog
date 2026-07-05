@@ -11,5 +11,16 @@
   "pricing": "usage-based, $0\u2013$100/seat",
   "vendorLockIn": "proprietary",
   "vendorLockInNote": "proprietary ontology",
+  "databasesSupported": [
+    "snowflake",
+    "bigquery",
+    "databricks"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://textql.com"
 }

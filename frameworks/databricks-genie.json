@@ -11,5 +11,13 @@
   "pricing": "included with Databricks",
   "vendorLockIn": "proprietary",
   "vendorLockInNote": "semantics built-in",
+  "databasesSupported": [
+    "databricks"
+  ],
+  "surfaces": [
+    "web"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://www.databricks.com/product/genie"
 }

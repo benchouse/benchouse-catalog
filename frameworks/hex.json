@@ -11,5 +11,17 @@
   "pricing": "$75/seat",
   "vendorLockIn": "partial",
   "vendorLockInNote": "semantics to import",
+  "databasesSupported": [
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "postgres",
+    "databricks"
+  ],
+  "surfaces": [
+    "web"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://hex.tech"
 }

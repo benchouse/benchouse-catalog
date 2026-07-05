@@ -11,5 +11,19 @@
   "pricing": "$200/month + $6/seat",
   "vendorLockIn": "proprietary",
   "vendorLockInNote": "semantics built-in",
+  "databasesSupported": [
+    "postgres",
+    "mysql",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "clickhouse"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://www.metabase.com"
 }

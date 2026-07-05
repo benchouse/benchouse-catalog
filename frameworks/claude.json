@@ -10,5 +10,14 @@
   "contextSupport": "connects-external",
   "pricing": "$25/seat",
   "vendorLockIn": "open",
+  "databasesSupported": [
+    "any (via MCP connectors)"
+  ],
+  "surfaces": [
+    "claude",
+    "web"
+  ],
+  "hasMcp": true,
+  "hasApi": true,
   "homepage": "https://claude.ai"
 }

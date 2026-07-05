@@ -10,5 +10,19 @@
   "contextSupport": "brings-own",
   "pricing": "$3000/month",
   "vendorLockIn": "open",
+  "databasesSupported": [
+    "postgres",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "databricks"
+  ],
+  "surfaces": [
+    "web",
+    "slack",
+    "claude"
+  ],
+  "hasMcp": true,
+  "hasApi": true,
   "homepage": "https://www.lightdash.com"
 }

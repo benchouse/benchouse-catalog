@@ -11,5 +11,16 @@
   "pricing": "$0\u2013$500/month",
   "vendorLockIn": "open",
   "vendorLockInNote": "metadata only",
+  "databasesSupported": [
+    "snowflake",
+    "bigquery",
+    "postgres",
+    "duckdb"
+  ],
+  "surfaces": [
+    "web"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://dagster.io"
 }

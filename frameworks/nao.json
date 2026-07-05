@@ -10,5 +10,18 @@
   "contextSupport": "connects-external",
   "pricing": "$30/seat",
   "vendorLockIn": "open",
+  "databasesSupported": [
+    "postgres",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "duckdb"
+  ],
+  "surfaces": [
+    "web",
+    "cli"
+  ],
+  "hasMcp": true,
+  "hasApi": true,
   "homepage": "https://getnao.io"
 }

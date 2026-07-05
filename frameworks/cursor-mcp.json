@@ -10,5 +10,13 @@
   "contextSupport": "connects-external",
   "pricing": "$20/seat",
   "vendorLockIn": "open",
+  "databasesSupported": [
+    "any (via MCP connectors)"
+  ],
+  "surfaces": [
+    "cursor"
+  ],
+  "hasMcp": true,
+  "hasApi": false,
   "homepage": "https://cursor.com"
 }

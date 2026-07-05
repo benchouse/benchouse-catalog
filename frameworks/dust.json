@@ -11,5 +11,16 @@
   "pricing": "$35/seat",
   "vendorLockIn": "partial",
   "vendorLockInNote": "connections built-in",
+  "databasesSupported": [
+    "snowflake",
+    "bigquery",
+    "postgres"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": true,
+  "hasApi": true,
   "homepage": "https://dust.tt"
 }

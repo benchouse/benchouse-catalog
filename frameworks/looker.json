@@ -11,5 +11,17 @@
   "pricing": "included with Looker",
   "vendorLockIn": "proprietary",
   "vendorLockInNote": "LookML built-in",
+  "databasesSupported": [
+    "bigquery",
+    "snowflake",
+    "redshift",
+    "postgres"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://cloud.google.com/looker"
 }

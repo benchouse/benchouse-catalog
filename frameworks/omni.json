@@ -11,5 +11,18 @@
   "pricing": "included with Omni",
   "vendorLockIn": "partial",
   "vendorLockInNote": "AI rules built-in",
+  "databasesSupported": [
+    "snowflake",
+    "bigquery",
+    "postgres",
+    "redshift",
+    "databricks"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": false,
+  "hasApi": true,
   "homepage": "https://omni.co"
 }
