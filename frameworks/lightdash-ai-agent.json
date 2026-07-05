@@ -1,0 +1,14 @@
+{
+  "slug": "lightdash-ai-agent",
+  "name": "Lightdash AI Agent",
+  "category": "bi-tool",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": false,
+  "logs": true,
+  "builtInEvals": true,
+  "contextSupport": "brings-own",
+  "pricing": "$3000/month",
+  "vendorLockIn": "open",
+  "homepage": "https://www.lightdash.com"
+}

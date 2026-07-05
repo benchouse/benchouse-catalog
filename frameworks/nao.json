@@ -1,0 +1,14 @@
+{
+  "slug": "nao",
+  "name": "nao",
+  "category": "ide",
+  "byoModel": true,
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "connects-external",
+  "pricing": "$30/seat",
+  "vendorLockIn": "open",
+  "homepage": "https://getnao.io"
+}

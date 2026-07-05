@@ -1,0 +1,15 @@
+{
+  "slug": "hex",
+  "name": "Hex",
+  "category": "notebook",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": true,
+  "builtInEvals": false,
+  "contextSupport": "connects-external",
+  "pricing": "$75/seat",
+  "vendorLockIn": "partial",
+  "vendorLockInNote": "semantics to import",
+  "homepage": "https://hex.tech"
+}

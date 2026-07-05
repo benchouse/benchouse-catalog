@@ -1,0 +1,15 @@
+{
+  "slug": "cortex-analyst",
+  "name": "Snowflake Cortex Analyst",
+  "category": "warehouse-native",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": false,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "brings-own",
+  "pricing": "included with Snowflake",
+  "vendorLockIn": "proprietary",
+  "vendorLockInNote": "semantics built-in",
+  "homepage": "https://www.snowflake.com/en/product/features/cortex-analyst/"
+}
