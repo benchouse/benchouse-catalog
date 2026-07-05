@@ -1,0 +1,15 @@
+{
+  "slug": "textql-ontology",
+  "name": "TextQL ontology",
+  "type": "ontology",
+  "warehousesSupported": [
+    "snowflake",
+    "bigquery",
+    "databricks"
+  ],
+  "openSource": false,
+  "portable": false,
+  "authoring": "TextQL ontology",
+  "pricing": "included with TextQL",
+  "homepage": "https://textql.com"
+}

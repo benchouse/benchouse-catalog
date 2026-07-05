@@ -1,0 +1,14 @@
+{
+  "slug": "claude",
+  "name": "Claude",
+  "category": "general-agent",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "connects-external",
+  "pricing": "$25/seat",
+  "vendorLockIn": "open",
+  "homepage": "https://claude.ai"
+}

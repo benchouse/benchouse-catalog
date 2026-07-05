@@ -1,0 +1,17 @@
+{
+  "slug": "dbt-semantic-layer",
+  "name": "dbt Semantic Layer (MetricFlow)",
+  "type": "metrics-layer",
+  "warehousesSupported": [
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "postgres",
+    "databricks"
+  ],
+  "openSource": true,
+  "portable": true,
+  "authoring": "dbt YAML (MetricFlow)",
+  "pricing": "dbt Cloud tiered; core open source",
+  "homepage": "https://www.getdbt.com/product/semantic-layer"
+}

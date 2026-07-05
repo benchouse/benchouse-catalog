@@ -1,0 +1,15 @@
+{
+  "slug": "looker",
+  "name": "Looker",
+  "category": "bi-tool",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": false,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "brings-own",
+  "pricing": "included with Looker",
+  "vendorLockIn": "proprietary",
+  "vendorLockInNote": "LookML built-in",
+  "homepage": "https://cloud.google.com/looker"
+}

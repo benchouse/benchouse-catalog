@@ -1,0 +1,16 @@
+{
+  "slug": "lookml",
+  "name": "LookML",
+  "type": "semantic-model",
+  "warehousesSupported": [
+    "bigquery",
+    "snowflake",
+    "redshift",
+    "postgres"
+  ],
+  "openSource": false,
+  "portable": false,
+  "authoring": "LookML",
+  "pricing": "included with Looker",
+  "homepage": "https://cloud.google.com/looker"
+}

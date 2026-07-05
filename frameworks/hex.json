@@ -2,7 +2,7 @@
   "slug": "hex",
   "name": "Hex",
   "category": "notebook",
-  "byoModel": false,
+  "byoModel": true,
   "interactiveCharts": true,
   "transparentLoop": true,
   "logs": true,

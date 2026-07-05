@@ -1,0 +1,17 @@
+{
+  "slug": "cube",
+  "name": "Cube",
+  "type": "semantic-model",
+  "warehousesSupported": [
+    "postgres",
+    "snowflake",
+    "bigquery",
+    "clickhouse",
+    "databricks"
+  ],
+  "openSource": true,
+  "portable": true,
+  "authoring": "YAML data models",
+  "pricing": "$40/seat",
+  "homepage": "https://cube.dev"
+}

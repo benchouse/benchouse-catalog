@@ -1,6 +1,6 @@
 {
   "slug": "lightdash-ai-agent",
-  "name": "Lightdash AI Agent",
+  "name": "Lightdash AI",
   "category": "bi-tool",
   "byoModel": false,
   "interactiveCharts": true,

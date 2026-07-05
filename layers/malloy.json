@@ -1,0 +1,15 @@
+{
+  "slug": "malloy",
+  "name": "Malloy",
+  "type": "semantic-model",
+  "warehousesSupported": [
+    "duckdb",
+    "bigquery",
+    "postgres"
+  ],
+  "openSource": true,
+  "portable": true,
+  "authoring": "Malloy language",
+  "pricing": "free (open source)",
+  "homepage": "https://www.malloydata.dev"
+}

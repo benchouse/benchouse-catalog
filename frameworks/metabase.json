@@ -1,0 +1,15 @@
+{
+  "slug": "metabase",
+  "name": "Metabase",
+  "category": "bi-tool",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": false,
+  "logs": true,
+  "builtInEvals": false,
+  "contextSupport": "brings-own",
+  "pricing": "$200/month + $6/seat",
+  "vendorLockIn": "proprietary",
+  "vendorLockInNote": "semantics built-in",
+  "homepage": "https://www.metabase.com"
+}

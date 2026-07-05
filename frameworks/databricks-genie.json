@@ -1,0 +1,15 @@
+{
+  "slug": "databricks-genie",
+  "name": "Databricks Genie",
+  "category": "warehouse-native",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": true,
+  "builtInEvals": true,
+  "contextSupport": "brings-own",
+  "pricing": "included with Databricks",
+  "vendorLockIn": "proprietary",
+  "vendorLockInNote": "semantics built-in",
+  "homepage": "https://www.databricks.com/product/genie"
+}

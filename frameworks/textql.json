@@ -1,0 +1,15 @@
+{
+  "slug": "textql",
+  "name": "TextQL",
+  "category": "text-to-sql",
+  "byoModel": false,
+  "interactiveCharts": false,
+  "transparentLoop": true,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "raw-sql-only",
+  "pricing": "usage-based, $0\u2013$100/seat",
+  "vendorLockIn": "proprietary",
+  "vendorLockInNote": "proprietary ontology",
+  "homepage": "https://textql.com"
+}

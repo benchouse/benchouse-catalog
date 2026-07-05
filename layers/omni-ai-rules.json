@@ -1,0 +1,16 @@
+{
+  "slug": "omni-ai-rules",
+  "name": "Omni AI rules",
+  "type": "ai-rules",
+  "warehousesSupported": [
+    "snowflake",
+    "bigquery",
+    "postgres",
+    "redshift"
+  ],
+  "openSource": false,
+  "portable": false,
+  "authoring": "Omni UI rules",
+  "pricing": "included with Omni",
+  "homepage": "https://omni.co"
+}

@@ -1,7 +1,8 @@
 {
   "slug": "none-raw-sql",
-  "name": "None (raw SQL)",
+  "name": "none (raw SQL)",
   "type": "none",
+  "warehousesSupported": [],
   "openSource": true,
   "portable": true,
   "authoring": "n/a",

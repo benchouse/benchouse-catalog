@@ -1,8 +1,14 @@
 {
   "slug": "lightdash-semantic-model",
-  "name": "Lightdash Semantic Model",
+  "name": "Lightdash semantic model",
   "type": "semantic-model",
-  "warehousesSupported": ["postgres", "snowflake", "bigquery"],
+  "warehousesSupported": [
+    "postgres",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "databricks"
+  ],
   "openSource": true,
   "portable": false,
   "authoring": "Lightdash YAML",

@@ -1,0 +1,17 @@
+{
+  "slug": "slayer",
+  "name": "SLayer",
+  "type": "metrics-layer",
+  "warehousesSupported": [
+    "postgres",
+    "mysql",
+    "snowflake",
+    "bigquery",
+    "clickhouse"
+  ],
+  "openSource": true,
+  "portable": true,
+  "authoring": "runtime-editable YAML (MCP)",
+  "pricing": "open source (pre-1.0)",
+  "homepage": "https://github.com/MotleyAI/slayer"
+}

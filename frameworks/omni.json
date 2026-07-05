@@ -1,0 +1,15 @@
+{
+  "slug": "omni",
+  "name": "Omni",
+  "category": "bi-tool",
+  "byoModel": false,
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": true,
+  "builtInEvals": false,
+  "contextSupport": "connects-external",
+  "pricing": "included with Omni",
+  "vendorLockIn": "partial",
+  "vendorLockInNote": "AI rules built-in",
+  "homepage": "https://omni.co"
+}

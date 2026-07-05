@@ -1,0 +1,15 @@
+{
+  "slug": "dust",
+  "name": "Dust",
+  "category": "general-agent",
+  "byoModel": true,
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": true,
+  "builtInEvals": false,
+  "contextSupport": "connects-external",
+  "pricing": "$35/seat",
+  "vendorLockIn": "partial",
+  "vendorLockInNote": "connections built-in",
+  "homepage": "https://dust.tt"
+}

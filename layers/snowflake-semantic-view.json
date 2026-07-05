@@ -1,8 +1,10 @@
 {
   "slug": "snowflake-semantic-view",
-  "name": "Snowflake Semantic View",
+  "name": "Snowflake semantic view",
   "type": "semantic-model",
-  "warehousesSupported": ["snowflake"],
+  "warehousesSupported": [
+    "snowflake"
+  ],
   "openSource": false,
   "portable": false,
   "authoring": "Snowflake YAML",

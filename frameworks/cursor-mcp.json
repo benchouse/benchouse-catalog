@@ -1,0 +1,14 @@
+{
+  "slug": "cursor-mcp",
+  "name": "Cursor + MCP",
+  "category": "ide",
+  "byoModel": true,
+  "interactiveCharts": false,
+  "transparentLoop": true,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "connects-external",
+  "pricing": "$20/seat",
+  "vendorLockIn": "open",
+  "homepage": "https://cursor.com"
+}

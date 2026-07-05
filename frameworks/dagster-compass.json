@@ -1,0 +1,15 @@
+{
+  "slug": "dagster-compass",
+  "name": "Dagster Compass",
+  "category": "text-to-sql",
+  "byoModel": false,
+  "interactiveCharts": false,
+  "transparentLoop": false,
+  "logs": true,
+  "builtInEvals": false,
+  "contextSupport": "raw-sql-only",
+  "pricing": "$0\u2013$500/month",
+  "vendorLockIn": "open",
+  "vendorLockInNote": "metadata only",
+  "homepage": "https://dagster.io"
+}
