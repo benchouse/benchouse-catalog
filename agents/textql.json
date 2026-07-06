@@ -3,6 +3,9 @@
   "name": "TextQL",
   "category": "text-to-sql",
   "byoModel": false,
+  "models": [
+    "fixed"
+  ],
   "interactiveCharts": false,
   "transparentLoop": true,
   "logs": false,

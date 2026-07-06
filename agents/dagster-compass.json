@@ -3,6 +3,9 @@
   "name": "Dagster Compass",
   "category": "text-to-sql",
   "byoModel": false,
+  "models": [
+    "fixed"
+  ],
   "interactiveCharts": false,
   "transparentLoop": false,
   "logs": true,

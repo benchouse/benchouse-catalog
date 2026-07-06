@@ -3,6 +3,9 @@
   "name": "Cursor + MCP",
   "category": "ide",
   "byoModel": true,
+  "models": [
+    "byo"
+  ],
   "interactiveCharts": false,
   "transparentLoop": true,
   "logs": false,

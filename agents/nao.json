@@ -3,6 +3,9 @@
   "name": "nao",
   "category": "ide",
   "byoModel": true,
+  "models": [
+    "byo"
+  ],
   "interactiveCharts": true,
   "transparentLoop": true,
   "logs": false,

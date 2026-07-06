@@ -3,6 +3,9 @@
   "name": "Dust",
   "category": "general-agent",
   "byoModel": true,
+  "models": [
+    "byo"
+  ],
   "interactiveCharts": true,
   "transparentLoop": true,
   "logs": true,

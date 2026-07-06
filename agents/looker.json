@@ -3,6 +3,9 @@
   "name": "Looker",
   "category": "bi-tool",
   "byoModel": false,
+  "models": [
+    "gemini"
+  ],
   "interactiveCharts": true,
   "transparentLoop": false,
   "logs": false,

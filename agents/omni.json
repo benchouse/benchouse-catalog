@@ -3,6 +3,9 @@
   "name": "Omni",
   "category": "bi-tool",
   "byoModel": false,
+  "models": [
+    "fixed"
+  ],
   "interactiveCharts": true,
   "transparentLoop": true,
   "logs": true,

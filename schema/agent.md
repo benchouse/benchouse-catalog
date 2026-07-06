@@ -9,6 +9,7 @@ or opinion field.
 | `name` | string | Display name. |
 | `category` | enum | `warehouse-native \| bi-tool \| notebook \| general-agent \| text-to-sql \| ide` |
 | `byoModel` | bool | Bring-your-own LLM (vs. a fixed/bundled model). |
+| `models` | enum list (optional) | Which LLM(s) the agent runs on: `byo` (bring-your-own / any) · `claude` · `openai` · `gemini` · `llama` · `mistral` · `fixed` (vendor-managed, model not publicly selectable). Omit if unknown rather than guessing. |
 | `interactiveCharts` | bool | Produces interactive charts, not just tables/text. |
 | `transparentLoop` | bool | Shows its reasoning/tool-call loop, not just a final answer. |
 | `logs` | bool | Exposes query/run logs to the user. |
@@ -23,6 +24,7 @@ or opinion field.
 
 Validation (enforced at API boot, fail-fast): `slug` non-empty/URL-safe and
 unique within the catalog; `category`, `contextSupport`, `vendorLockIn` must
-be within the enums above; `name` required. A profile need not have a
+be within the enums above; every `models` value (if present) must be within
+its enum; `name` required. A profile need not have a
 benchmarked leaderboard entry, and a leaderboard entry need not have a
 profile — the link is soft, by slug.

@@ -3,6 +3,9 @@
   "name": "Claude",
   "category": "general-agent",
   "byoModel": false,
+  "models": [
+    "claude"
+  ],
   "interactiveCharts": true,
   "transparentLoop": true,
   "logs": false,

@@ -3,6 +3,9 @@
   "name": "Databricks Genie",
   "category": "warehouse-native",
   "byoModel": false,
+  "models": [
+    "fixed"
+  ],
   "interactiveCharts": true,
   "transparentLoop": true,
   "logs": true,

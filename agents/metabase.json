@@ -3,6 +3,9 @@
   "name": "Metabase",
   "category": "bi-tool",
   "byoModel": false,
+  "models": [
+    "fixed"
+  ],
   "interactiveCharts": true,
   "transparentLoop": false,
   "logs": true,

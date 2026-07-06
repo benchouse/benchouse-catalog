@@ -3,6 +3,9 @@
   "name": "Snowflake Cortex Analyst",
   "category": "warehouse-native",
   "byoModel": false,
+  "models": [
+    "fixed"
+  ],
   "interactiveCharts": true,
   "transparentLoop": false,
   "logs": false,
