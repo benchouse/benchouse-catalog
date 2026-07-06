@@ -1,6 +1,6 @@
-# Framework profile schema
+# Agent profile schema
 
-File: `frameworks/<slug>.json`. Facts only — there is deliberately no rating
+File: `agents/<slug>.json`. Facts only — there is deliberately no rating
 or opinion field.
 
 | Field | Type | Notes |
