@@ -1,0 +1,17 @@
+{
+  "slug": "nao-semantic-model-yaml",
+  "name": "nao semantic model (YAML)",
+  "type": "semantic-model",
+  "warehousesSupported": [
+    "postgres",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "duckdb"
+  ],
+  "openSource": false,
+  "portable": false,
+  "authoring": "nao semantics YAML",
+  "pricing": "included with nao",
+  "homepage": "https://getnao.io"
+}

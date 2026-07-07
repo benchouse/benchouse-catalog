@@ -1,0 +1,10 @@
+{
+  "slug": "supersimple-semantic-model",
+  "name": "Supersimple semantic model",
+  "type": "semantic-model",
+  "openSource": false,
+  "portable": false,
+  "authoring": "Supersimple workspace data model",
+  "pricing": "included with Supersimple",
+  "homepage": "https://supersimple.io"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "supersimple",
+  "name": "Supersimple",
+  "category": "bi-tool",
+  "byoModel": false,
+  "models": [
+    "fixed"
+  ],
+  "interactiveCharts": true,
+  "transparentLoop": false,
+  "logs": false,
+  "builtInEvals": false,
+  "contextSupport": "brings-own",
+  "pricing": "contact sales",
+  "vendorLockIn": "proprietary",
+  "surfaces": [
+    "web"
+  ],
+  "hasMcp": true,
+  "hasApi": false,
+  "homepage": "https://supersimple.io"
+}

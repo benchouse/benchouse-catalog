@@ -1,0 +1,17 @@
+{
+  "slug": "nao-context-rules",
+  "name": "nao context rules",
+  "type": "ai-rules",
+  "warehousesSupported": [
+    "postgres",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "duckdb"
+  ],
+  "openSource": false,
+  "portable": false,
+  "authoring": "markdown rules file (RULES.md)",
+  "pricing": "included with nao",
+  "homepage": "https://getnao.io"
+}
