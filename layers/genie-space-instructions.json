@@ -1,0 +1,12 @@
+{
+  "slug": "genie-space-instructions",
+  "name": "Genie space instructions",
+  "type": "ai-rules",
+  "warehousesSupported": [
+    "databricks"
+  ],
+  "openSource": false,
+  "portable": false,
+  "authoring": "Databricks Genie space UI",
+  "pricing": "included with Databricks"
+}

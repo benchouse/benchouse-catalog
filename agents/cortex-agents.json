@@ -1,0 +1,27 @@
+{
+  "slug": "cortex-agents",
+  "name": "Snowflake Cortex Agents",
+  "category": "warehouse-native",
+  "byoModel": false,
+  "models": [
+    "fixed"
+  ],
+  "interactiveCharts": true,
+  "transparentLoop": true,
+  "logs": true,
+  "builtInEvals": true,
+  "contextSupport": "brings-own",
+  "pricing": "included with Snowflake",
+  "vendorLockIn": "proprietary",
+  "vendorLockInNote": "semantics built-in; orchestration is Snowflake-side",
+  "databasesSupported": [
+    "snowflake"
+  ],
+  "surfaces": [
+    "web",
+    "slack"
+  ],
+  "hasMcp": true,
+  "hasApi": true,
+  "homepage": "https://www.snowflake.com/en/product/features/cortex/"
+}
